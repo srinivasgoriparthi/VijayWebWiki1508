@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vijay Electrical Works</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background-color: #f5f7fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #003399, #0099cc);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1rem;
+      letter-spacing: 0.5px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    .section-title {
+      text-align: center;
+      color: #003366;
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      border-bottom: 3px solid #0099cc;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .about {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .about img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-right: 2rem;
+      border: 3px solid #0099cc;
+    }
+
+    .about-text {
+      flex: 1;
+    }
+
+    .about-text h2 {
+      color: #003366;
+      margin-bottom: 0.5rem;
+    }
+
+    .about-text p {
+      font-size: 1rem;
+      color: #555;
+    }
+
+    .services, .projects {
+      background: white;
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      margin-bottom: 2rem;
+    }
+
+    .service-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .service-item {
+      background: #e6f4ff;
+      border-left: 5px solid #0099cc;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+
+    .service-item h3 {
+      color: #003366;
+      margin-bottom: 0.5rem;
+    }
+
+    .project-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .project-item {
+      background: #f9fcff;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 1rem;
+      transition: 0.3s;
+    }
+
+    .project-item:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .project-item h4 {
+      color: #003366;
+      margin-bottom: 0.5rem;
+    }
+
+    footer {
+      background: #003366;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 1rem;
+      margin-top: 2rem;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      .about {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .about img {
+        margin-bottom: 1rem;
+        margin-right: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Vijay Electrical Pvt. Ltd.</h1>
+    <p>Expert Electrical Contract Works | Industrial, Commercial & Residential Projects</p>
+  </header>
+
+  <div class="container">
+    <!-- MD PROFILE -->
+    <section class="about">
+      <img src="DPN.jpeg" alt="Managing Director Photo">
+      <div class="about-text">
+        <h2>Mr.Goriparthi Vijay Krishna</h2>
+        <h4>Managing Director & Chief Electrical Engineer</h4>
+        <p>
+          With over <strong>15 years of experience</strong> in electrical infrastructure, automation systems,
+          and high-voltage installations, Mr. Kumar has successfully led over 300+ commercial and industrial
+          projects across India. His vision drives our company towards quality, safety, and innovation in every connection we make.
+        </p>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services">
+      <h2 class="section-title">Our Services</h2>
+      <div class="service-list">
+        <div class="service-item">
+          <h3>Industrial Electrical Works</h3>
+          <p>HT/LT panel installation, transformers, and plant wiring with safety compliance.</p>
+        </div>
+        <div class="service-item">
+          <h3>Commercial Building Wiring</h3>
+          <p>Complete power & lighting distribution setup for offices, malls, and complexes.</p>
+        </div>
+        <div class="service-item">
+          <h3>Solar Power Installation</h3>
+          <p>Design and installation of grid-connected solar power systems for industries and homes.</p>
+        </div>
+        <div class="service-item">
+          <h3>Generator & UPS Setup</h3>
+          <p>Supply, wiring, and commissioning of backup power systems for seamless operations.</p>
+        </div>
+        <div class="service-item">
+          <h3>Electrical Maintenance Contracts</h3>
+          <p>Annual maintenance and inspection services for commercial & industrial clients.</p>
+        </div>
+        <div class="service-item">
+          <h3>Automation & Control Panels</h3>
+          <p>Custom PLC/SCADA systems and motor control solutions for industrial automation.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects">
+      <h2 class="section-title">Completed Projects</h2>
+      <div class="project-list">
+        <div class="project-item">
+          <h4>Metro Rail Power System</h4>
+          <p>Supplied and commissioned electrical panels and lighting across 12 metro stations.</p>
+        </div>
+        <div class="project-item">
+          <h4>Industrial Plant - Pune</h4>
+          <p>Complete electrical setup for 3MW production facility with HT yard and automation.</p>
+        </div>
+        <div class="project-item">
+          <h4>IT Park, Hyderabad</h4>
+          <p>Electrical distribution and backup power for 25-floor corporate IT infrastructure.</p>
+        </div>
+        <div class="project-item">
+          <h4>Solar Project - Chennai</h4>
+          <p>Installed 1.5MW rooftop solar grid system with monitoring and protection setup.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 ElectroSpark Pvt. Ltd. | All Rights Reserved | Contact: info@electrospark.com</p>
+  </footer>
+</body>
+</html>
